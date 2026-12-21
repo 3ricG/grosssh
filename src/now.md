@@ -15,21 +15,18 @@ header-includes:
 
 # NOW {.green}
 
-##### Updated: 2026-03-15 @ 22:15
+##### Updated: 2026-12-20 @ 22:25
 
 ----
 
 ### 🎮 Playing {.green}
-- [Clair Obcure: Expedition 33](https://www.expedition33.com/)
-- [NetHack](https://www.nethack.org/)
-- [Balatro](https://www.playbalatro.com/)
+- [Donsol](https://100r.co/site/donsol.html)
+- [Final Fantasy Resonance](https://www.square-enix.com/finalfantasyresonance/en_US/) (*want to play...*)
 
 ### 🎧 Listening To {.green}
-- [Nullsleep - Boundary](https://musicbrainz.org/release-group/befbf57c-bd2d-46d4-a0cc-eb28221cf612)
-- [King Yosef - Spire of Fear](https://musicbrainz.org/release-group/c1358a91-9552-449e-8e70-ac5bf1f5d801)
-- [Maenad Veyl - Body Count](https://listenbrainz.org/album/427a86b9-b4b1-4f6e-912d-8047e6b7d972/)
-- [Converge - Love is Not Enough](https://musicbrainz.org/release-group/21465b8f-cf0a-479e-a1f2-e17f41f138bf)
-- [Carpenter Brut - Leather Temple](https://listenbrainz.org/album/613e0ce5-80ac-4875-84a5-562a65f75ee7/)
+- [Ninajirachi - I Love My Computer, All My Friends Are Inside It](https://musicbrainz.org/release/4eec61ef-9f51-4cc8-9acd-671957cf4a69)
+- [Nine Inch Nails and Boys Noize - Nine Inch Noize](https://musicbrainz.org/release/83b74638-525a-48be-b102-1c1dfbe7852e)
+- [Rosetta - Temporal Lapse](https://musicbrainz.org/release/130c7198-559c-4695-b5b9-14ad84c19669)
 
 ### 📖 Reading {.green}
 - _[Memory's Legion](https://search.worldcat.org/title/1300408288)_
@@ -37,15 +34,9 @@ header-includes:
 - _[Music theory for electronic music producers](https://search.worldcat.org/title/1038020910)_
  by J.Anthony Allen
 
-##### Want to Read {.green}
-- _[Project Hail Mary](https://search.worldcat.org/title/1336702821)_
- by Andy Weir
-- _[Ringworld](https://search.worldcat.org/title/5456625)_
- by Larry Niven
-
 ### 📓 Learning {.green}
 - 日本語
-- How to make audio plugins (VST/CLAP/JSFX)
+- Audio Engineering and Acoustics
 
 ### ⚒️  Working On {.green}
 - [Meshtastic](https://meshtastic.org/)
@@ -54,49 +45,47 @@ header-includes:
 
 
 \
-I've been training all Winter by cycling on a trainer in my basement
-(using Zwift). Spring is nearly hear, and now that I'm riding outside it 
-feels like the training is paying off. I want to be in much better shape
-by the Summer so that I can do well in [the triathlon relay](https://www.delmosports.com/events/escape-the-cape-new-jerseys-best-triathlon)
-that I do with my brother and sister. I'm also hoping to get more than
-3000mi on my bike this year, which I'll only do if I keep my fitness up.
+I have *not* been keeping up with this... my last update was in March.
+A lot has happened in the past year, but luckily nothing major/critical.
+While I was training in Winter and Spring for a triathlon relay, I didn't
+end up participating because I had a few conflicting events. My overall
+fitness has been decreasing all Fall, and I'm kind of out-of-shape; but
+I'm planning to start my Winter training soon, which should force me back
+into a reasonable level of Winter fitness. Today I did one of my last 
+rides of the year. While I wanted to reach 3000mi, I only managed to get
+2,766.9 mi (maybe a few more miles if its warm enough over the next few
+weeks). Overall, my cycling stats are higher than last year - more miles,
+more climbing, more activities than 2025. Hopefully I can improve more
+into 2027, and hit the 3000mi goal I set for 2026.
 
-Reading and video games have taken a bit of a backburner between cycling,
-music, and work; but I am hoping to read and play some more as the year goes
-on. [PAX East](https://east.paxsite.com/) is happening later this month, so
-that might get me back into a gaming mood. My brother an I were excited to
-try [Marathon](https://marathonthegame.com/); but it turns out that it won't
-work with Linux/Proton, and requires a kernel-level anti-cheat (rootkit) to
-run on Windows. If that ever changes, we may take a look at it.
+Reading and video games never really recovered since my update in March.
+Music and work have consumed most of my time, along with other things in
+my personal life. I do hope to get at least 12 books completed in 2027,
+just to be consistent with a book each month. I generally read science
+fiction, but I have a few fiction books I'd like to read next year as well.
 
-Just like in 2024, I'm participating in [WeeklyBeats](https://weeklybeats.com/mukti) again
-this year. I've kept up so far with 11 tracks, two of which I did with my
-brother. We're trying to do a collaboration track every month, but if we get
-into a groove, maybe we'll do more. My tracks have a little more "polish"
-than they did early in 2024; but I'm still not the best at mixing, and I've
-been rushing a lot of them. That being said, I still made some fun ones:
+I *almost* was able to make tracks each week of the year for [WeeklyBeats](https://weeklybeats.com/mukti),
+but did miss two weeks this Fall. 50 tracks is still a lot, and even though
+its not as consistent as 2024, I have a few tracks that I'm pretty proud of,
+here are a few:
 
-- [NUMERARE](https://weeklybeats.com/mukti/music/numerare)
-- [IMPARFAIT](https://weeklybeats.com/mukti/music/imparfait-2)
-- [TOKERU](https://weeklybeats.com/mukti/music/tokeru-2) (With Phil!)
-- [MAINTAIN](https://weeklybeats.com/mukti/music/maintain)
-- [AGITPROP](https://weeklybeats.com/mukti/music/agitprop) (With Phil!)
-- [BOBENO KVAR](https://weeklybeats.com/mukti/music/bobeno-kvar)
-- [CATTLE](https://weeklybeats.com/mukti/music/cattle-2)
+- [TOKERU](https://weeklybeats.com/mukti/music/tokeru-2) (With Phil!) (*linked here already*)
+- [CATTLE](https://weeklybeats.com/mukti/music/cattle-2) (*linked here already*)
+- [SOURIS](https://weeklybeats.com/mukti/music/souris)
+- [MEGA!](https://weeklybeats.com/mukti/music/mega!)
+- [AKUMU](https://weeklybeats.com/mukti/music/akumu-2)
+- [RED CIRCLE](https://weeklybeats.com/mukti/music/red-circle)
+- [DECIPHER](https://weeklybeats.com/mukti/music/decipher)
+- [RINGS](https://weeklybeats.com/mukti/music/rings-3)
+- [ARCADIA](https://weeklybeats.com/mukti/music/arcadia)
+- [PUSH FOR HELP](https://weeklybeats.com/mukti/music/push-for-help-2)
+- [NEMATIC](https://weeklybeats.com/mukti/music/nematic-2)
 
-You'll notice that I'm not doing the Esperanto theme this year. While I 
-tried in 2024, I never picked up enough of the language, and need to start
-studying again. BOBENO KVAR is Esperanto, but I only used that name to
-continue the naming I had in 2024 for Spool (my cat) themed tracks. In 2025
-I came up with a few tracks that I wanted to turn into an album, but never
-did. I think that after 2026 is over, or maybe part way through the year,
-I'm going to try to clean them up into an actual album. I may also pull
-some of my WB26 tracks to include as well, and get Phil to record some
-guitars.
-
-While WB26 will keep me busy, I am also thinking about scheduling another 
-international cycling trip.... we'll see if I end up following through
-with that 😅.
+I hope to make more music in 2027, maybe mixing and releasing better versions
+of my 2026 submissions. Without the weekly deadline, I'm hoping to build some
+much better produced tracks with a more cohesive sound tying multiple tracks
+together. I can't guarantee that I'll release an album, but I'm definitely
+going to try.
 
 <svg height="1" width="100" style="display:block;margin:auto;"><line x1="0" y1="0" x2="100" y2="0" stroke="white" /></svg>
 
