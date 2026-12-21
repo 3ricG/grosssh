@@ -33,9 +33,14 @@ My favorite keyboard, a 75% Alice layout with QMK firmware.
 - [Dirtywave M8 Manual](https://dirtywave.com/pages/resources-downloads)
 - [Mega FM Manual](https://www.twistedelectrons.com/downloads-firmware)
 - [Reaper DAW](https://www.reaper.fm/)
+- [Subvert](https://www.subvert.fm/)
+- [ListenBrainz](https://listenbrainz.org)
 
 ### 🎨 Art {.green}
 - [Hundredrabbits](https://100r.co/site/home.html)
+
+### 🚴 Fitness {.green}
+- [Intervals](https://intervals.icu/) 
 
 ### 🌀 Misc {.green}
 - [No Hello](https://nohello.net/en/)
